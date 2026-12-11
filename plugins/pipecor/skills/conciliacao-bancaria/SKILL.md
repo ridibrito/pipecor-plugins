@@ -61,8 +61,8 @@ Casos:
 - **Um crédito que paga várias parcelas** (ex.: "RECEBIMENTOS AMIL, lote com 5
   parcelas"): uma chamada por parcela, todas na data do crédito, com o lote nas
   `notes`. A soma das chamadas tem que dar o valor do crédito.
-- **Valor acima do previsto**: é aceito. A diferença volta em
-  `receipt.adjustment`. Conte ao usuário, porque costuma indicar previsão
+- **Valor acima do previsto**: é aceito. A diferença volta no campo
+  `adjustment` do bloco `receipt` da resposta. Conte ao usuário, porque costuma indicar previsão
   errada na tabela de comissão.
 - **Valor abaixo do previsto**: descubra o motivo **antes** da baixa.
   - Vem outro crédito depois → `final: false`.
@@ -72,9 +72,9 @@ Casos:
 
 ### 3. Conferir a resposta
 
-- `receipt.open_after` diz quanto falta na parcela; `receipt.final` diz se ela
-  fechou.
-- `receivable.status = settled` significa que a conta a receber foi baixada e
+- No bloco `receipt` da resposta, `open_after` diz quanto falta na parcela e
+  `final` diz se ela fechou.
+- No bloco `receivable`, `status` igual a `settled` significa que a conta a receber foi baixada e
   o dinheiro entrou no caixa. Com `partial: true`, ela segue aberta para o
   próximo crédito.
 - Marque o crédito como conciliado na sua lista.
@@ -97,7 +97,7 @@ Casos:
 | --- | --- | --- |
 | `not_found_or_not_allowed` | id errado | buscar o id em `pipecor_search_commissions` |
 | `ambiguous_receivable` | conta com várias comissões abertas | escolher uma das listadas em `commissions` |
-| `invalid_commission_state` | parcela já quitada ou estornada | ler `details.commission` e mostrar ao usuário (ver "Limites") |
+| `invalid_commission_state` | parcela já quitada ou estornada | ler o campo `commission` dentro de `details` e mostrar ao usuário (ver "Limites") |
 | `invalid_amount` | zero, negativo ou mais de 2 casas | corrigir o valor |
 | `invalid_arguments` | campo a mais ou tipo errado | a mensagem diz qual campo |
 
@@ -116,9 +116,11 @@ Casos:
 ## Fechamento
 
 1. Some, por dia, as entradas e saídas conciliadas e compare com o saldo do
-   extrato no fim de cada dia. Se o conector expõe operações do dono, use
-   `financial.getCashFlow` via `pipecor_describe_operation` e
-   `pipecor_run_read_operation` (só leitura). Senão, peça ao usuário o saldo
+   extrato no fim de cada dia. Se o conector expõe operações do dono,
+   procure em `pipecor_list_operations` a operação `getCashFlow` do grupo
+   financeiro (fluxo de caixa), confira os campos com
+   `pipecor_describe_operation` e rode com `pipecor_run_read_operation` (só
+   leitura). Senão, peça ao usuário o saldo
    da tela *Contas e conciliação* no último dia.
 2. Entregue um resumo com:
    - créditos conciliados (data, valor, parcela);

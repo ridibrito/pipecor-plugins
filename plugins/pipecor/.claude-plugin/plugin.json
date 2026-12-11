@@ -1,7 +1,7 @@
 {
   "name": "pipecor",
   "displayName": "PipeCor",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Conector MCP do PipeCor com procedimentos para corretoras: conciliação bancária e, aos poucos, os demais fluxos.",
   "author": {
     "name": "PipeCor",

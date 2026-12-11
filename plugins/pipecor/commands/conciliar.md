@@ -4,8 +4,7 @@ argument-hint: "[conta e período, ou o extrato anexado]"
 ---
 
 Concilie o extrato bancário com o PipeCor seguindo a skill `conciliacao-bancaria`.
-
-Contexto do usuário: $ARGUMENTS
+Use a conta, o período ou o extrato que o usuário indicou junto do comando.
 
 Antes da primeira baixa, confirme:
 - a conta e o período;
