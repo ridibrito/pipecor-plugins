@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.5 — 2026-12-11
+
+- README e manifesto descrevem em palavras simples o que as ferramentas do
+  conector podem fazer: enviar mensagens, excluir e cancelar, registrar
+  pagamentos (sem movimentar dinheiro) e mudar acesso. Pedido da política do
+  diretório da Anthropic.
+
 ## 0.1.4 — 2026-12-11
 
 - Texto do plugin dentro da política do diretório da Anthropic: o README do
