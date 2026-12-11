@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.4 — 2026-12-11
+
+- Texto do plugin dentro da política do diretório da Anthropic: o README do
+  plugin deixa de trazer comandos de instalação, nomes de arquivos de
+  configuração e endereços; a skill de conciliação troca nomes de campo com
+  ponto (que pareciam endereços) por "campo X do bloco Y"; o comando
+  `/conciliar` deixa de usar variável no texto.
+- README diz que o plugin é feito e mantido pelo próprio PipeCor.
+
 ## 0.1.3 — 2026-10-07
 
 - Nome de exibição "PipeCor" e links de documentação, suporte e termos de
