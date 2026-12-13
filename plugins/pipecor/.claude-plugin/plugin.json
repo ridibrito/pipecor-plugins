@@ -1,8 +1,8 @@
 {
   "name": "pipecor",
   "displayName": "PipeCor",
-  "version": "0.1.5",
-  "description": "Conector MCP oficial do PipeCor com procedimentos para corretoras, a começar pela conciliação bancária. Além de consultar, as ferramentas podem enviar mensagens aos clientes, excluir registros do CRM, cancelar lotes de repasse, registrar pagamentos já feitos (sem movimentar dinheiro) e trocar o responsável de negócios; com a permissão do dono, também operar equipes, permissões e configurações.",
+  "version": "0.2.0",
+  "description": "Conector oficial do PipeCor para consultar e atualizar o CRM, preparar e enviar mensagens pelo WhatsApp do card, conferir comissões e registrar pagamentos já realizados. Conforme as permissões, também pode excluir registros, alterar responsáveis e cancelar lotes de repasses. Não movimenta dinheiro.",
   "author": {
     "name": "PipeCor",
     "url": "https://pipecor.com"

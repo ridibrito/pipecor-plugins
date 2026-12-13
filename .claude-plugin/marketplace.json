@@ -6,7 +6,7 @@
     {
       "name": "pipecor",
       "source": "./plugins/pipecor",
-      "description": "Conector MCP do PipeCor com procedimentos para corretoras: conciliação bancária e, aos poucos, os demais fluxos."
+      "description": "Conector MCP do PipeCor com procedimentos para corretoras: conciliação bancária e follow-up de WhatsApp pelo card."
     }
   ]
 }

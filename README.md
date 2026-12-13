@@ -18,7 +18,7 @@ as permissões de quem autorizou.
 
 | Plugin | O que traz |
 | --- | --- |
-| [`pipecor`](plugins/pipecor) | Conector MCP do PipeCor, skill de conciliação bancária e comando `/conciliar` |
+| [`pipecor`](plugins/pipecor) | Conector MCP do PipeCor, follow-up de WhatsApp no card, conciliação bancária e comando `/conciliar` |
 
 ## Atualizações
 
