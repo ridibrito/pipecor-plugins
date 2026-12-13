@@ -1,12 +1,8 @@
 ---
-description: Conciliar o extrato bancário com o PipeCor (baixa das comissões recebidas até o saldo bater)
-argument-hint: "[conta e período, ou o extrato anexado]"
+description: Conferir comissões e repasses já pagos no PipeCor
+argument-hint: "[conta e período]"
 ---
 
-Concilie o extrato bancário com o PipeCor seguindo a skill `conciliacao-bancaria`.
-Use a conta, o período ou o extrato que o usuário indicou junto do comando.
-
-Antes da primeira baixa, confirme:
-- a conta e o período;
-- o saldo inicial;
-- a lista de créditos do extrato que você vai tratar.
+Siga a skill `conciliacao-bancaria`. Confirme a conta e o período.
+Use uma lista de créditos sem dados sensíveis. Apresente cada baixa
+para confirmação antes de registrar.

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0 — Em preparação
+
+- Mesmo catálogo explícito e mesmos procedimentos dos plugins PipeCor para Claude e ChatGPT. Requer nova autorização.
+- Prévia e confirmação do follow-up de WhatsApp pelo card.
+- A operação genérica do dono permanece disponível na conexão MCP personalizada.
+
+
 ## 0.1.5 — 2026-12-11
 
 - README e manifesto descrevem em palavras simples o que as ferramentas do

@@ -2,8 +2,8 @@
 
 O PipeCor é o CRM e financeiro de corretoras de planos de saúde, seguros e
 consórcios. Este plugin conecta o Claude à conta PipeCor da corretora e traz
-os procedimentos que o conector sozinho não ensina, começando pela
-conciliação bancária das comissões recebidas das seguradoras e operadoras.
+dois procedimentos para a equipe, o follow-up de WhatsApp pelo card e a
+conciliação das comissões recebidas das seguradoras e operadoras.
 
 O plugin é feito e mantido pelo próprio PipeCor.
 
@@ -13,9 +13,8 @@ O plugin é feito e mantido pelo próprio PipeCor.
   OAuth com o login da própria corretora. As ferramentas respeitam as
   permissões de quem autorizou, e o PipeCor confere a conta e as permissões a
   cada chamada.
-- **Nenhum código local:** o plugin não roda scripts nem hooks e não envia
-  dados a nenhum outro serviço. Skills e comandos são só instruções em texto.
-- **Dados:** ficam no PipeCor. O plugin não guarda nada. A política de
+- **Nenhum código local:** o plugin não roda scripts nem hooks locais. Skills e comandos são só instruções em texto.
+- **Dados:** o Claude recebe os resultados das ferramentas autorizadas. A política de
   privacidade e a documentação do conector estão nos links da listagem.
 
 ## O que as ferramentas do conector podem fazer
@@ -34,9 +33,7 @@ marcadas para o Claude pedir confirmação antes de usar.
   de repasses aos corretores, individualmente ou em lote. O conector **não
   movimenta dinheiro** nem faz transferência bancária: só registra no PipeCor
   um pagamento que já aconteceu fora dele.
-- **Mudar acesso:** trocar o responsável de um negócio. Com a permissão
-  "Operação completa da conta", que só o dono da conta pode dar, o Claude
-  também opera as telas de equipes, permissões e configurações da corretora.
+- **Responsáveis** — trocar o responsável de um negócio.
 - **Criar e alterar:** cadastrar e editar contatos, empresas, negócios,
   tarefas, vendas e processos do ADM, e anexar comprovantes de repasse.
 
@@ -48,10 +45,19 @@ do PipeCor.
 No primeiro uso, o Claude pede para autorizar o PipeCor no navegador. O acesso
 segue as permissões da pessoa que autorizou.
 
+## Follow-up pelo card
+
+Peça ao Claude para preparar uma mensagem usando a conversa do negócio.
+Escolha o card e o canal se houver mais de uma possibilidade. Confira o
+destinatário e o texto e confirme o envio. Enquanto estiver na fila, a
+mensagem ainda aguarda envio. No WhatsApp oficial, fora da janela de
+24 horas, use um modelo aprovado no Atendimento do PipeCor.
+
 ## Conteúdo
 
 | Tipo | Nome | Para quê |
 | --- | --- | --- |
+| Skill | `follow-up-whatsapp` | Confirmar cliente, canal e texto antes do envio na conversa vinculada ao negócio |
 | Skill | `conciliacao-bancaria` | Baixa das comissões a partir do extrato até o saldo bater |
 | Comando | `/conciliar` | Atalho para iniciar a conciliação |
 
